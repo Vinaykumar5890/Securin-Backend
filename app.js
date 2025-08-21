@@ -5,8 +5,8 @@ const cors = require('cors');
 const fs = require('fs');
 
 const app = express();
-const PORT = process.env.PORT || 5000
-const MONGOURL = process.env.MONGO_URL
+const PORT = 3000
+const MONGOURL = 'mongodb+srv://vinayyadav:Kb4uPwPmjx2ShOzn@cluster0.fv2hjsb.mongodb.net/recipes_db?retryWrites=true&w=majority&appName=Cluster0'
 
 // Connect to MongoDB
 mongoose
